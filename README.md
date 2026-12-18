@@ -135,7 +135,10 @@ The test suite runs **18 API tests** covering validation, filtering, summary agg
 
 ## Screenshots
 
-> `docs/home.png` and `docs/edit.png`
+## Screenshots
+
+![SpendWise Home](docs/home.png)
+![Edit Expense](docs/edit.png)
 
 ---
 
