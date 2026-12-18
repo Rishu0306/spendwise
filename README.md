@@ -137,7 +137,8 @@ The test suite runs **18 API tests** covering validation, filtering, summary agg
 
 ## Screenshots
 
-![SpendWise Home](docs/home.png)
+![SpendWise Home](docs/home.jpeg)
+
 ![Edit Expense](docs/edit.png)
 
 ---
